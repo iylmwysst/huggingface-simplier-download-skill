@@ -1,0 +1,4 @@
+interface:
+  display_name: "HF Simplier Download"
+  short_description: "Set up uv and download Hugging Face files"
+  default_prompt: "Use $huggingface-simplier-download-skill to set up uv and download a model or file from Hugging Face into a local folder."
